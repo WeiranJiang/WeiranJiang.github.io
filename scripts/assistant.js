@@ -11,6 +11,7 @@ import {
    homepage has to say so. Entry pages are `<id>.html` at the root, which looks
    like any other page here — hence testing for home rather than for them. */
 const HOME = /\/(index\.html)?$/.test(location.pathname) ? "" : "index.html";
+const REQUEST_TIMEOUT_MS = 20_000;
 
 const {
   question: MAX_QUESTION, historyTurns: MAX_HISTORY, historyText: MAX_HISTORY_TEXT,
@@ -228,12 +229,14 @@ export function mountAssistant(root, data) {
           body: buildRequest(trimmed, history, passages, previousSources),
           credentials: "omit",
           referrerPolicy: "no-referrer",
-          signal: AbortSignal.timeout(30_000),
+          signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
         });
         const payload = await response.json().catch(() => null);
         if (!response.ok || typeof payload?.answer !== "string" || !payload.answer.trim()) {
           const error = typeof payload?.error === "string" && payload.error;
-          throw new Error(error || "I couldn’t get an answer right now. Try again in a moment.");
+          throw new Error(error || "I couldn’t get an answer right now. Try again in a moment.", {
+            cause: response.status,
+          });
         }
 
         const cited = new Set(Array.isArray(payload.sources) ? payload.sources : []);
@@ -241,20 +244,25 @@ export function mountAssistant(root, data) {
           text: payload.answer,
           sources: knowledge.filter(({ title }) => cited.has(title)),
         };
-        if (result.sources.length) previousSources = result.sources;
       }
 
       pending.remove();
       addMessage("assistant", result.text, result.sources);
+      if (result.sources.length) previousSources = result.sources;
       history.push({ role: "user", content: trimmed });
       history.push({ role: "assistant", content: result.text.slice(0, MAX_HISTORY_TEXT) });
       if (history.length > MAX_HISTORY) history.splice(0, history.length - MAX_HISTORY);
     } catch (error) {
       pending.remove();
-      const message = error.name === "TimeoutError" || error instanceof TypeError
+      const connectionFailed = error.name === "TimeoutError" || error instanceof TypeError;
+      const message = connectionFailed
         ? "I couldn’t reach the assistant. Try again in a moment."
         : error.message;
       addMessage("error", message, matches.slice(0, 3));
+      if (matches.length && (connectionFailed || [502, 503, 504].includes(error.cause))) {
+        const fallback = localAnswer(matches);
+        addMessage("assistant", fallback.text);
+      }
       if (!input.value) input.value = trimmed;
     } finally {
       busy = false;

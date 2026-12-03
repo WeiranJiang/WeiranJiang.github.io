@@ -250,10 +250,10 @@ export const atPenn = [
   {
     id: "whfc",
     short: "WHFC",
-    website: "https://whartonhedgefundclub.com/",
+    website: "https://www.instagram.com/whartonhedgefundclub/",
     role: "L/S Committee",
     org: "Wharton Hedge Fund Club",
-    date: "Oct 2025 - Present",
+    date: "Oct 2025 - Oct 2026",
     place: "Philadelphia, PA",
     points: [
       "Built long/short equity pitches using industry research, comparable-company analysis, and DCF valuation, and presented the recommendations to club members.",

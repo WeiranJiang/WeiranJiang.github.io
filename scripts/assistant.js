@@ -161,7 +161,7 @@ export function mountAssistant(root, data) {
         class: "assistant-foot",
         id: "assistant-disclaimer",
         text: endpoint
-          ? "Questions are sent to Google Gemni"
+          ? "Questions are sent to Google Gemini"
           : "Answers use Alice’s public site.",
       }),
     ]

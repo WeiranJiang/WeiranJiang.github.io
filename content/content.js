@@ -66,7 +66,6 @@ export const intro = {
     /* action: "ask" opens the assistant instead of navigating. */
     { label: "Ask about Alice", action: "ask" },
     { label: "Résumé", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261203", external: true },
-    { label: "Stock pitches", href: "pitches.html" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/weiran-jiang", external: true },
     { label: "Email", href: "mailto:wajiang@wharton.upenn.edu" },
   ],
@@ -283,9 +282,9 @@ export const work = [
     date: "2023 - 2024",
     place: "Ypsilanti, MI",
     summary:
-      "A life-size mobility device for seniors that our team built with a Lemelson-MIT InvenTeam grant. We received a provisional patent and presented our work at MIT.",
+      "A life-size mobility device for seniors that our team built with a Lemelson-MIT InvenTeam grant. We filed a provisional patent application and presented our work at MIT.",
     body: [
-      "SoloStep came out of our EMUiNVENT InvenTeam. It’s a motorized device that helps people with limited mobility move between sitting, standing, and lying down without someone lifting them. With a lot of help from our mentors, we built a working, life-size prototype, and Microsoft’s Make What’s Next program helped us file a provisional patent.",
+      "SoloStep came out of our EMUiNVENT InvenTeam. It’s a motorized device that helps people with limited mobility move between sitting, standing, and lying down without someone lifting them. With a lot of help from our mentors, we built a working, life-size prototype, and Microsoft’s Make What’s Next program helped us file a provisional patent application.",
       "We presented at EurekaFest at MIT in June 2024, where I also won the Lemelson-MIT EurekaFest essay contest.",
     ],
     points: [
@@ -625,7 +624,6 @@ export const sections = [
   { id: "about", label: "About", heading: "About & Contact" },
   /* A page rather than a section: `href` sends the nav link elsewhere. */
   { id: "archive", label: "Archive", href: "archive.html" },
-  { id: "blog", label: "Blog", href: "blog.html" },
 ];
 
 /* An entry with `heading` is a section on the homepage; one with `href` is just

@@ -282,9 +282,9 @@ export const work = [
     date: "2023 - 2024",
     place: "Ypsilanti, MI",
     summary:
-      "A life-size mobility device for seniors that our team built with a Lemelson-MIT InvenTeam grant. We filed a provisional patent application and presented our work at MIT.",
+      "A life-size mobility device for seniors that our team built with a Lemelson-MIT InvenTeam grant. We received a provisional patent and presented our work at MIT.",
     body: [
-      "SoloStep came out of our EMUiNVENT InvenTeam. It’s a motorized device that helps people with limited mobility move between sitting, standing, and lying down without someone lifting them. With a lot of help from our mentors, we built a working, life-size prototype, and Microsoft’s Make What’s Next program helped us file a provisional patent application.",
+      "SoloStep came out of our EMUiNVENT InvenTeam. It’s a motorized device that helps people with limited mobility move between sitting, standing, and lying down without someone lifting them. With a lot of help from our mentors, we built a working, life-size prototype. With support from Microsoft’s Make What’s Next program, we received a provisional patent.",
       "We presented at EurekaFest at MIT in June 2024, where I also won the Lemelson-MIT EurekaFest essay contest.",
     ],
     points: [

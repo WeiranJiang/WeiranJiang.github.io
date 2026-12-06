@@ -65,7 +65,7 @@ export const intro = {
   links: [
     /* action: "ask" opens the assistant instead of navigating. */
     { label: "Ask about Alice", action: "ask" },
-    { label: "Résumé", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261203", external: true },
+    { label: "Résumé", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261205", external: true },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/weiran-jiang", external: true },
     { label: "Email", href: "mailto:wajiang@wharton.upenn.edu" },
   ],
@@ -609,7 +609,7 @@ export const about = {
   contact: [
     { label: "Email", value: "wajiang@wharton.upenn.edu", href: "mailto:wajiang@wharton.upenn.edu" },
     { label: "LinkedIn", value: "weiran-jiang", href: "https://www.linkedin.com/in/weiran-jiang" },
-    { label: "Résumé", value: "PDF", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261203" },
+    { label: "Résumé", value: "PDF", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261205" },
   ],
 };
 

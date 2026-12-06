@@ -408,7 +408,17 @@ export function renderDetailedEntries(items, press = []) {
 
       const main = el("div", { class: "entry__main" }, [
         el("div", { class: "entry__titlerow" }, [
-          el("h3", { class: "entry__title", text: item.org || item.name }),
+          el("h3", { class: "entry__title" }, [
+            item.website
+              ? el("a", {
+                  class: "entry__link",
+                  href: item.website,
+                  target: "_blank",
+                  rel: "noreferrer noopener",
+                  text: item.org || item.name,
+                })
+              : item.org || item.name,
+          ]),
           pressTiles(cited),
         ]),
         item.role || item.kind

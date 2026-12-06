@@ -58,14 +58,14 @@ export const intro = {
   /* Each string is its own paragraph. */
   paragraphs: [
     "I’m a student in Penn’s Jerome Fisher M&T Program, studying finance at Wharton and computer science at SEAS.",
-    "Right now I’m an investment banking analyst at Arbor Lake Capital. At Penn, I co-lead the Wharton Undergraduate Entrepreneurship Club and work with the M&T Innovation Fund, Moso Capital, and the Wharton Undergraduate Finance Club.",
+    "Right now I’m a part-time investment banking analyst at Arbor Lake Capital. At Penn, I co-lead the Wharton Undergraduate Entrepreneurship Club and work with the M&T Innovation Fund, Moso Capital, and the Wharton Undergraduate Finance Club.",
   ],
 
   /* Compact buttons under the introduction. */
   links: [
     /* action: "ask" opens the assistant instead of navigating. */
     { label: "Ask about Alice", action: "ask" },
-    { label: "Résumé", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261205", external: true },
+    { label: "Résumé", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261205-2", external: true },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/weiran-jiang", external: true },
     { label: "Email", href: "mailto:wajiang@wharton.upenn.edu" },
   ],
@@ -84,7 +84,7 @@ export const intro = {
     {
       label: "Currently",
       lines: [
-        "IB Summer Analyst, Arbor Lake Capital",
+        "IB Part-Time Analyst, Arbor Lake Capital",
         "Co-President, WUEC",
         "Team Member, MTIF",
         "VC Scout, Moso Capital",
@@ -104,7 +104,7 @@ export const intro = {
 export const experience = [
   {
     id: "arbor-lake-capital",
-    role: "Investment Banking Summer Analyst",
+    role: "Investment Banking Part-Time Analyst",
     org: "Arbor Lake Capital",
     date: "May 2026 - Present",
     place: "Ann Arbor, MI",
@@ -352,6 +352,7 @@ export const blog = {
 export const education = [
   {
     org: "Saline High School",
+    website: "https://www.salineschools.org/schools/high-school-9-12/saline-high-school/",
     place: "Saline, MI",
     date: "2021 - 2025",
     points: [
@@ -363,12 +364,14 @@ export const education = [
   },
   {
     org: "Oakland University Summer Mathematics Institute",
+    website: "https://www.oakland.edu/math/outreach/ousmi/",
     place: "Rochester, MI",
     date: "2024",
     points: ["4.0 GPA. Linear Algebra (MTH 2775) and Introduction to Advanced Mathematical Thinking (MTH 3002)."],
   },
   {
     org: "Washtenaw Community College",
+    website: "https://www.wccnet.edu/",
     place: "Ann Arbor, MI",
     date: "2024 - 2025",
     points: ["4.0 GPA. Multivariable Calculus (MTH 293) and Introduction to Accounting Principles."],
@@ -609,7 +612,7 @@ export const about = {
   contact: [
     { label: "Email", value: "wajiang@wharton.upenn.edu", href: "mailto:wajiang@wharton.upenn.edu" },
     { label: "LinkedIn", value: "weiran-jiang", href: "https://www.linkedin.com/in/weiran-jiang" },
-    { label: "Résumé", value: "PDF", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261205" },
+    { label: "Résumé", value: "PDF", href: "assets/files/Alice_Jiang's_Resume.pdf?v=20261205-2" },
   ],
 };
 

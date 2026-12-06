@@ -1,6 +1,7 @@
 name = "ask-about-alice"
 main = "src/index.js"
 compatibility_date = "2026-08-01"
+compatibility_flags = ["fetch_redirect_error"]
 # No nodejs_compat: the Worker talks to Gemini over plain fetch and pulls in
 # nothing from npm.
 

@@ -272,9 +272,33 @@ export const work = [
     date: "2026",
     summary: "One of four teams selected for the final round, exploring commercial applications of Penn Engineering’s SPOTs technology.",
     links: [
-      { label: "Y-Prize Competition", href: "https://yprize.upenn.edu/", external: true },
-      { label: "SPOTs technology", href: "https://yprize.upenn.edu/technology/spots/", external: true },
-      { label: "SPOTs research paper", href: "https://arxiv.org/abs/2606.23916", external: true },
+      {
+        label: "Y-Prize Competition",
+        href: "https://yprize.upenn.edu/",
+        external: true,
+        preview: {
+          image: "assets/img/link-previews/y-prize.png",
+          description: "Penn’s technology commercialization competition.",
+        },
+      },
+      {
+        label: "SPOTs technology",
+        href: "https://yprize.upenn.edu/technology/spots/",
+        external: true,
+        preview: {
+          image: "assets/img/link-previews/spots-brief.png",
+          description: "Technology overview, capabilities and commercialization challenge.",
+        },
+      },
+      {
+        label: "SPOTs research paper",
+        href: "https://arxiv.org/abs/2606.23916",
+        external: true,
+        preview: {
+          image: "assets/img/link-previews/spots-paper.png",
+          description: "Scalable reflective communication for microscopic electronics.",
+        },
+      },
     ],
   },
   {

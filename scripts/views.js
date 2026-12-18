@@ -128,21 +128,34 @@ function entryLinks(item) {
   return el(
     "div",
     { class: "entry__links" },
-    item.links.map((link) =>
-      el(
+    item.links.map((link) => {
+      const attributes = {
+        href: link.href,
+        target: link.external ? "_blank" : null,
+        rel: link.external ? "noreferrer noopener" : null,
+      };
+      const arrow = link.external
+        ? el("span", { class: "btn__glyph", text: "↗", "aria-hidden": "true" })
+        : null;
+      if (link.preview) {
+        return el("a", { ...attributes, class: "link-preview" }, [
+          el("span", { class: "link-preview__image" }, [
+            el("img", { src: link.preview.image, alt: "", loading: "lazy", decoding: "async" }),
+          ]),
+          el("span", { class: "link-preview__content" }, [
+            el("span", { class: "link-preview__title", text: link.label }),
+            el("span", { class: "link-preview__description", text: link.preview.description }),
+            el("span", { class: "link-preview__domain", text: new URL(link.href).hostname }),
+          ]),
+          arrow,
+        ]);
+      }
+      return el(
         "a",
-        {
-          class: "btn",
-          href: link.href,
-          target: link.external ? "_blank" : null,
-          rel: link.external ? "noreferrer noopener" : null,
-        },
-        [
-          link.label,
-          link.external ? el("span", { class: "btn__glyph", text: "↗", "aria-hidden": "true" }) : null,
-        ]
-      )
-    )
+        { ...attributes, class: "btn" },
+        [link.label, arrow]
+      );
+    })
   );
 }
 

@@ -324,10 +324,9 @@ export const work = [
       "We presented at EurekaFest at MIT in June 2024, where I also won the Lemelson-MIT EurekaFest essay contest.",
     ],
     points: [
-      "Co-led the 5-person InvenTeam and ran community outreach.",
       "Sourced the requirements from resident interviews at University Living, StoryPoint, and Saline Senior Center.",
       "Helped win a $7,500 Lemelson-MIT InvenTeam grant and an additional $1,500 from Saline Area Schools.",
-      "Ran 5 prototype iterations; named inventor on U.S. Provisional Patent 63/655,566.",
+      "5 prototype iterations; named inventor on U.S. Provisional Patent 63/655,566.",
       "Presented at MIT’s EurekaFest, and won the Lemelson-MIT EurekaFest essay contest.",
     ],
     images: [
@@ -345,7 +344,7 @@ export const work = [
       {
         src: "assets/images/emuinvent-team-2.jpg",
         alt: "EMUiNVENT team members standing together after a build session with the mobility device",
-        caption: "After a build session.",
+        caption: "Playing with dishes.",
       },
       {
         src: "assets/images/MIT3.jpg",

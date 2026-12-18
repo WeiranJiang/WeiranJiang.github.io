@@ -269,7 +269,7 @@ export const work = [
     id: "y-prize",
     name: "Y-Prize Competition",
     kind: "Finalist",
-    date: "2026",
+    date: "2026 - 2027",
     summary: "One of four teams selected for the final round, exploring commercial applications of Penn Engineering’s SPOTs technology.",
     links: [
       {
@@ -394,8 +394,7 @@ export const education = [
     points: [
       "Salutatorian. 4.4348 weighted GPA, 4.0 unweighted.",
       "SAT 1560 — 800 math, 760 reading and writing.",
-      "AP exams: Calculus BC 5, Chemistry 5, Chinese 5, Computer Science 5, Language and Composition 5, U.S. Government 5, Psychology 5, U.S. History 4.",
-      "Further AP coursework: Literature, Macroeconomics, Microeconomics, Physics C: Mechanics, Statistics.",
+      "AP exams: Calculus BC 5, Chemistry 5, Chinese 5, Computer Science 5, Language and Composition 5, Literature 5, Macroeconomics 5, Microeconomics 5, Statistics 5, U.S. Government 5, Psychology 5, U.S. History 4.",
     ],
   },
   {

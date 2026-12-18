@@ -6,7 +6,7 @@ import {
   ASSISTANT_LIMITS as LIMITS, buildKnowledge, selectPassages,
 } from "../../scripts/assistant-knowledge.js";
 
-const DEFAULT_MODEL = "gemini-3.6-flash";
+const DEFAULT_MODEL = "gemini-3.5-flash-lite";
 const ANSWER_TOKENS = 2048;
 const UPSTREAM_TIMEOUT_MS = 18_000;
 const BLOCKED_FINISH = new Set(["SAFETY", "PROHIBITED_CONTENT", "BLOCKLIST", "SPII", "RECITATION"]);
@@ -243,6 +243,7 @@ export default {
       return json(result, 200, headers);
     } catch (error) {
       if (error?.name === "TimeoutError") {
+        console.warn("Gemini request timed out");
         return json({ error: "The assistant took too long to answer. Try again in a moment." }, 504, headers);
       }
       console.error("Assistant request failed");

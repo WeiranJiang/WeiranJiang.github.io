@@ -27,7 +27,7 @@ local excerpts from the site.
 | `GEMINI_API_KEY` | Required Worker secret. |
 | `ALLOWED_ORIGINS` | Comma-separated browser origins, set in `wrangler.toml`. |
 | `ASK_RATE_LIMITER` | Required Cloudflare rate-limiting binding, set to 12 requests per minute per IP. Use a distinct namespace ID if deploying another assistant in the same account. |
-| `MODEL` | Optional Gemini model override. Defaults to `gemini-3.6-flash`. |
+| `MODEL` | Optional Gemini model override. Defaults to `gemini-3.5-flash-lite`. |
 | `THINKING_LEVEL` | Optional Gemini thinking level. Defaults to `minimal`. |
 
 The endpoint is public. CORS limits which other sites can read responses in a

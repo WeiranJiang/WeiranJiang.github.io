@@ -266,6 +266,17 @@ export const atPenn = [
 
 export const work = [
   {
+    id: "y-prize",
+    name: "Y-Prize Competition",
+    kind: "Finalist",
+    date: "2026",
+    summary: "One of four teams selected for the final round, exploring commercial applications of Penn Engineering’s SPOTs technology.",
+    links: [
+      { label: "Y-Prize Competition", href: "https://yprize.upenn.edu/", external: true },
+      { label: "SPOTs technology", href: "https://yprize.upenn.edu/technology/spots/", external: true },
+    ],
+  },
+  {
     id: "slimetime",
     name: "Google Chrome Study Extension",
     kind: "Personal project",

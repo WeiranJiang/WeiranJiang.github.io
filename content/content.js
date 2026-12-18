@@ -274,6 +274,7 @@ export const work = [
     links: [
       { label: "Y-Prize Competition", href: "https://yprize.upenn.edu/", external: true },
       { label: "SPOTs technology", href: "https://yprize.upenn.edu/technology/spots/", external: true },
+      { label: "SPOTs research paper", href: "https://arxiv.org/abs/2606.23916", external: true },
     ],
   },
   {

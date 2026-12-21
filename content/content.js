@@ -314,7 +314,7 @@ export const work = [
   {
     id: "solostep",
     name: "SoloStep",
-    kind: "EMUiNVENT InvenTeam — Co-Team Lead & Community Outreach Lead",
+    kind: "EMUiNVENT InvenTeam — Community Outreach Lead",
     date: "2023 - 2024",
     place: "Ypsilanti, MI",
     summary:
